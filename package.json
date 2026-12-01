@@ -16,6 +16,6 @@
     "export:agent": "node scripts/export-agent.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.1"
+    "@playwright/test": "1.65.1"
   }
 }
